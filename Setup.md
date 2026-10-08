@@ -16,7 +16,7 @@ PipeWire is required. Proton-BM selects it automatically when available.
 2. Run the batch file in the game's prefix using winetricks/protontricks, or Faugus's **Edit → Tools → Run**.
 3. Set `dsdmo=n` in the game's `WINEDLLOVERRIDES`, keeping other DLL overrides and separating entries with `;`. If none exists, set `WINEDLLOVERRIDES=dsdmo=n`.
 
-To return to the built-in effects, remove the native effects override from `WINEDLLOVERRIDES`. If it is the only entry, remove the variable.
+To return to the built-in effects, set `dsdmo=b` in `WINEDLLOVERRIDES`, preserving other entries.
 
 ## REFLEC BEAT
 
