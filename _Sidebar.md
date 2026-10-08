@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Setup](Setup)
   * [IIDX 27+](Setup#iidx-27)
-    * [Audio](Setup#audio)
+    * [Requirement](Setup#requirement)
     * [Audio Effects](Setup#audio-effects)
   * [REFLEC BEAT](Setup#reflec-beat)
