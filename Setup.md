@@ -14,9 +14,9 @@ PipeWire is required. Proton-BM selects it automatically when available.
 
 1. Place `assets/dsdmo-register.bat` and `dsdmo.dll` beside `spice64.exe`.
 2. Run the batch file in the game's prefix using winetricks/protontricks, or Faugus's **Edit → Tools → Run**.
-3. Set `dsdmo=n` in the game's `WINEDLLOVERRIDES`, keeping other DLL overrides and separating entries with `;`. If none exists, set `WINEDLLOVERRIDES=dsdmo=n`.
+3. Set `WINEDLLOVERRIDES=dsdmo=n`.
 
-To return to the built-in effects, set `dsdmo=b` in `WINEDLLOVERRIDES`, preserving other entries.
+To return to the built-in effects, set `WINEDLLOVERRIDES=dsdmo=b`.
 
 ## REFLEC BEAT
 
