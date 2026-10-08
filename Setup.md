@@ -19,4 +19,4 @@
 
 ## REFLEC BEAT
 
-**DO NOT** use spice2x from the `-full.zip` package; multitouch will not work.
+Do not use the Linux variant of spice2x, or multitouch will not work.
