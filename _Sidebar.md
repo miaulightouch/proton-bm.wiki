@@ -2,5 +2,4 @@
 * [Setup](Setup)
   * [IIDX 27+](Setup#iidx-27)
     * [Requirement](Setup#requirement)
-    * [Audio Effects](Setup#audio-effects)
   * [REFLEC BEAT](Setup#reflec-beat)
