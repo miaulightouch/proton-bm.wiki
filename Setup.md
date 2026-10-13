@@ -1,5 +1,8 @@
 # Setup
 
+> [!WARNING]
+> WASAPI exclusive and ASIO playback also require exclusive access to the PipeWire output device.
+
 ## IIDX 27+
 
 ### Requirement
