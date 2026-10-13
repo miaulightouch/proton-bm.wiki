@@ -5,16 +5,13 @@
 ### Requirement
 
 - PipeWire with a session manager that honors exclusive playback.
-- TDJ: a compatible monitor running at 120 Hz.
 
-With Proton-BM defaults, including ASIO name `XONAR SOUND CARD(64)`:
+With Proton-BM, ASIO is enabled by default in IIDX 27+.
 
-| Mode | Spice2x arguments | Extra ENV |
-| --- | --- | --- |
-| LDJ / WASAPI | `-iidxsounddevice wasapi` | None |
-| TDJ / ASIO | `-iidxtdj` | None |
-
-If the prefix overrides the Wine audio driver, add `WINE_AUDIO_DRIVER=pipewire` for WASAPI.
+| Mode | Spice2x arguments |
+| --- | --- |
+| WASAPI exclusive | `-iidxsounddevice wasapi` |
+| TDJ | `-iidxtdj` |
 
 ## REFLEC BEAT
 
