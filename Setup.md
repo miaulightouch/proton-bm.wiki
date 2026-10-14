@@ -9,12 +9,14 @@
 
 - PipeWire with a session manager that honors exclusive playback.
 
-With Proton-BM, ASIO is enabled by default in IIDX 27+.
+### Audio Mode
 
-| Mode | Spice2x arguments |
-| --- | --- |
-| WASAPI exclusive | `-iidxsounddevice wasapi` |
-| TDJ | `-iidxtdj` |
+Different mode run with different backend, use WASAPI if ASIO bugged.
+
+| Mode | Spice2x arguments | Note
+| --- | --- | --- |
+| ASIO | none | default
+| WASAPI exclusive | `-iidxsounddevice wasapi` |  |
 
 ## REFLEC BEAT
 
