@@ -1,5 +1,7 @@
 * [Home](Home)
 * [Setup](Setup)
+  * [Installation](Setup#installation)
+    * [Proton-BM Latest wrapper](Setup#proton-bm-latest-wrapper)
   * [IIDX 27+](Setup#iidx-27)
     * [Requirement](Setup#requirement)
   * [REFLEC BEAT](Setup#reflec-beat)
